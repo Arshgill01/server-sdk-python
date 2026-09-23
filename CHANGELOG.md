@@ -12,6 +12,8 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 - Preserve the API Call ID on SDK errors raised while waiting for a call result,
   so callers can resume querying the same call after a connection failure, API
   error, or timeout. The create-and-wait example accepts `--call-id` to resume.
+- Map malformed or non-JSON API responses to the SDK's stable error hierarchy
+  instead of leaking a JSON decoder exception to callers.
 
 ## [1.0.1] - 2026-09-23
 
